@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 train.log
 preds.npz
+catboost_info/
